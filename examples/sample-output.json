@@ -1,0 +1,101 @@
+[
+  {
+    "name": "polars",
+    "channel": "conda-forge",
+    "latestVersion": "2.2.0",
+    "summary": "Dataframes powered by a multithreaded, vectorized query engine, written in Rust",
+    "description": "Polars is a DataFrame interface on top of an OLAP Query Engine implemented in Rust using Apache Arrow Columnar Format as the memory model.",
+    "totalDownloads": 15003705,
+    "license": "MIT",
+    "platforms": [
+      "linux-64",
+      "linux-aarch64",
+      "linux-ppc64le",
+      "osx-64",
+      "osx-arm64",
+      "win-64"
+    ],
+    "versionCount": 196,
+    "dependencies": [
+      "polars-runtime-32",
+      "python"
+    ],
+    "created": "2022-06-07",
+    "lastUpdated": "2026-11-27",
+    "homepage": "https://github.com/pola-rs/polars",
+    "repository": "https://github.com/pola-rs/polars",
+    "documentation": "https://docs.pola.rs/",
+    "installCommand": "conda install -c conda-forge polars",
+    "url": "https://anaconda.org/conda-forge/polars",
+    "source": "search polars"
+  },
+  {
+    "name": "polars-ds",
+    "channel": "conda-forge",
+    "latestVersion": "0.14.0",
+    "summary": "Polars extension for general data science use cases",
+    "description": null,
+    "totalDownloads": 317264,
+    "license": "MIT",
+    "platforms": [
+      "linux-64",
+      "linux-aarch64",
+      "osx-64",
+      "osx-arm64",
+      "win-64"
+    ],
+    "versionCount": 18,
+    "dependencies": [
+      "python",
+      "polars",
+      "libgcc",
+      "__glibc",
+      "libstdcxx",
+      "python_abi"
+    ],
+    "created": "2024-03-24",
+    "lastUpdated": "2026-11-05",
+    "homepage": "https://github.com/abstractqqq/polars_ds_extension",
+    "repository": null,
+    "documentation": "https://polars-ds-extension.readthedocs.io/",
+    "installCommand": "conda install -c conda-forge polars-ds",
+    "url": "https://anaconda.org/conda-forge/polars-ds",
+    "source": "search polars"
+  },
+  {
+    "name": "polars-st",
+    "channel": "conda-forge",
+    "latestVersion": "0.11.0",
+    "summary": "Polars ST provides spatial operations on Polars DataFrames, Series, and Expressions.",
+    "description": "polars-st provides geometry operations under the namespace st on Polars Expr, Series, DataFrame and LazyFrame. Functions used to read files or parse geometries are available at the module root.",
+    "totalDownloads": 114719,
+    "license": "LGPL-2.1-or-later",
+    "platforms": [
+      "linux-64",
+      "linux-aarch64",
+      "osx-64",
+      "osx-arm64",
+      "win-64"
+    ],
+    "versionCount": 13,
+    "dependencies": [
+      "python",
+      "polars",
+      "pyogrio",
+      "pyarrow",
+      "certifi",
+      "libgcc",
+      "__glibc",
+      "libstdcxx",
+      "python_abi"
+    ],
+    "created": "2025-11-02",
+    "lastUpdated": "2026-10-18",
+    "homepage": "https://github.com/oreilles/polars-st",
+    "repository": "https://github.com/oreilles/polars-st",
+    "documentation": "https://oreilles.github.io/polars-st/",
+    "installCommand": "conda install -c conda-forge polars-st",
+    "url": "https://anaconda.org/conda-forge/polars-st",
+    "source": "search polars"
+  }
+]
